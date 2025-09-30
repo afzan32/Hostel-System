@@ -1,0 +1,8 @@
+{
+   students: [],
+  securities: [],
+  warden: null,
+  rooms: [],
+  nightPasses: [],
+  keyTransactions: []
+}
